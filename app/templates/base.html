@@ -11,6 +11,17 @@
     <link rel="shortcut icon" href="{% static 'img/favicon.ico' %}" type="image/x-icon" />
     <link href="https://fonts.googleapis.com/css?family=Source+Serif+Pro|Nunito" rel="stylesheet">
     <link href="{% static 'css/wbhb.css' %}" rel="stylesheet">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M654ZY5ZFW"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-M654ZY5ZFW');
+    </script>
+
     {% block css %}{% endblock %}
     <style type="text/css">
         #source-table_wrapper th {

@@ -1,0 +1,33 @@
+# The image is published publicly, so keep credentials, data dumps and local state out of it.
+# viewer/migrations is gitignored but must stay in the image: production has no other source for it.
+
+# Legacy import script (contains database credentials) and its data dump
+load_data.py
+load_collex_data.py
+wbhb.txt
+*.sql
+*.bz2
+.env*
+
+# Generated caches: each container builds its own with /fill-cache or the fillcache command
+sources_datatables.json
+export.txt
+!templates/export.txt
+.last_cache_fill
+
+# Build artifacts
+**/__pycache__
+**/*.pyc
+*.egg-info
+
+# Design files and notes
+ERD.pdf
+branding.ai
+color_scheme.png
+todo.txt
+**/*.docx
+**/.DS_Store
+
+# Docker's own files
+Dockerfile
+.dockerignore
